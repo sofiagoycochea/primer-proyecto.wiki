@@ -1,0 +1,5 @@
+# Caso práctico
+1. El accionar de ambas partes conlleva a delito, puesto que el programador filtró datos personales sin consentimiento informado, proporcionados por el empleador, quien no especificó eliminar dicha información a la hora de realizar la página.
+2. Se ha cometido infracción de la Ley 25.326: Protección de datos personales.
+3. En dicho caso denunciaría la exposición de mis datos personales sin previo consentimiento ante la Dirección Nacional de Protección de Datos Personales.
+4. Tanto el dueño de la veterinaria como el programador son culpables de la infracción, ya que la responsabilidad primaria del dueño era aclarar correctamente el tratamiento de los datos personales previamente consentidos por sus clientes, y el programador debía conocer la ley y velar por su cumplimiento, protegiendo la privacidad de dicha información. Mientras que, tanto los dueños de las mascotas como el servidor, no contaban con ninguna responsabilidad que atentara con el cumplimiento de dicha ley.
